@@ -1,0 +1,11 @@
+{
+  "name": "agent-team-setup",
+  "owner": { "name": "u-ninja" },
+  "plugins": [
+    {
+      "name": "agent-team-setup",
+      "source": "./",
+      "description": "Set up and grow a team of specialist Claude Code agents for any project."
+    }
+  ]
+}

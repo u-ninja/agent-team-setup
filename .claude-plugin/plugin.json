@@ -1,0 +1,6 @@
+{
+  "name": "agent-team-setup",
+  "description": "Sets up and grows a team of specialist Claude Code agents for any project: departments of 3-5 agents, a roster, a charter, model tiers and CLAUDE.md rules so the main session delegates by default.",
+  "version": "1.0.0",
+  "license": "MIT"
+}
